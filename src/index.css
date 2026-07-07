@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1C1F22;
+  --inkSoft: #3A3E42;
+  --paper: #FCFCFB;
+  --panel: #F3F3F1;
+  --line: #E2E1DD;
+  --textMute: #71767B;
+  --volt: #C6FF3D;
+  --voltDeep: #8FCC00;
+  --danger: #E0393F;
+  --imgBg: transparent;
+  --imgBlend: multiply;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--paper);
+  color: var(--ink);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@keyframes slideUpFade {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-section {
+  animation: slideUpFade 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.animate-section-1 { animation-delay: 0.1s; }
+.animate-section-2 { animation-delay: 0.3s; }
+.animate-section-3 { animation-delay: 0.5s; }
